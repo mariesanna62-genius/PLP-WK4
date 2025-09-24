@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Responsive layout demo with grid, flexbox, and accessible navigation.">
+  <title>Responsive Layout Example</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header>
+    <h1>My Responsive Page</h1>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="grid-container">
+    <article class="content">
+      <section id="home" class="hero">
+        <h2>Welcome!</h2>
+        <p>
+          A responsive multi-section layout using CSS Grid and Flexbox. Resize to see it adapt.
+        </p>
+        <div class="hero-actions">
+          <a href="#services" class="btn btn-primary">Explore Services</a>
+          <a href="#contact" id="contactBtn" class="btn">Get in Touch</a>
+        </div>
+      </section>
+
+      <section id="services" class="features-grid">
+        <h3>Our Services</h3>
+        <div class="features">
+          <div class="feature">
+            <h4>Design</h4>
+            <p>Clean, user-centered interfaces with an eye for detail.</p>
+          </div>
+          <div class="feature">
+            <h4>Development</h4>
+            <p>Modern web apps built with accessibility and performance in mind.</p>
+          </div>
+          <div class="feature">
+            <h4>Consulting</h4>
+            <p>Guidance on architecture, UX, and best practices.</p>
+          </div>
+          <div class="feature">
+            <h4>Support</h4>
+            <p>Ongoing improvements and maintenance as your needs evolve.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="testimonials">
+        <h3>What Clients Say</h3>
+        <div class="testimonial-row">
+          <blockquote class="testimonial">“Fast delivery and great communication throughout.”</blockquote>
+          <blockquote class="testimonial">“They transformed our web experience across devices.”</blockquote>
+          <blockquote class="testimonial">“Accessible, performant, and beautiful. Highly recommended.”</blockquote>
+        </div>
+      </section>
+
+      <section class="gallery">
+        <h3>Recent Work</h3>
+        <div class="gallery-grid">
+          <div class="tile">Project A</div>
+          <div class="tile">Project B</div>
+          <div class="tile">Project C</div>
+          <div class="tile">Project D</div>
+          <div class="tile">Project E</div>
+          <div class="tile">Project F</div>
+        </div>
+      </section>
+
+      <section id="contact" class="cta">
+        <h3>Ready to start?</h3>
+        <p>Let’s build something responsive and delightful together.</p>
+        <a href="#home" class="btn btn-primary">Back to top</a>
+      </section>
+    </article>
+
+    <aside class="sidebar">
+      <h3>Sidebar</h3>
+      <p>Extra information or ads go here.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Responsive Site</p>
+  </footer>
+  <script>
+    (function() {
+      var btn = document.getElementById('contactBtn');
+      if (btn) {
+        btn.addEventListener('click', function() {
+          alert('Email: mariesanna@gmail.com\nPhone: 0113266384');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
